@@ -1,0 +1,1 @@
+import{A as e,T as t}from"./index-BrqDR6JP.js";var n=[3,7,14,30,60,100];function r(r,i,a=e()){let o=0,s=0,c=0,l=[],u=[...r].sort()[0];for(let e=u??a;u&&e<=a;e=t(e,1))r.has(e)?(++o%7==0&&(c=Math.min(2,c+1)),s=Math.max(s,o)):e!==a&&!i.has(e)&&o&&(c?(c--,l.push(e)):o=0);return{current:o,longest:s,freezes:c,frozen:l,doneToday:r.has(a),next:n.find(e=>e>o)}}export{r as n,n as t};
